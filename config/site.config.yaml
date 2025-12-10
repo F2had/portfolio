@@ -310,3 +310,4 @@ security:
   externalLinks:
     noopener: true # Add rel="noopener noreferrer" to external links
     newTab: true # Open external links in new tab
+    confirmLeave: true # Show confirmation dialog before leaving site
